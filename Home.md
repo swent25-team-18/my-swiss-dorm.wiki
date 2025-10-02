@@ -38,3 +38,5 @@ For the moment, we will use the suggested time allocation described [here](https
 ### Risk Planning
 * Identified:
     * For few weeks, some of us will have impediments, which may limit the flexibility of organizing team meetings.
+* Anticipated:
+    * The push notifications and the geolocalisation implementation is not a familiar mecanism for us.
