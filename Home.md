@@ -10,8 +10,12 @@ Branch names should follow one of these two patterns:
 A usual commit message should follow the [conventional commits style](https://www.conventionalcommits.org/en/v1.0.0/).
 
 ### Code review
-Each pull request must be reviewed by at least one teammate.
-TODO
+* Each pull request must be reviewed by at least one teammate and the Scrum Master ensures reviews are performed promptly.
+* The discussion about the pull request must be done using the github environment, in order to facilitate the review process.
+* For new features, confirm that design patterns are applied correctly and that integration issues are addressed.
+* For modifications to existing code, the motivation should be clear even weeks later.
+* A simple "LGTM" is acceptable only for small, trivial fixes.
+* Broken code should not be merged to the main branch
 
 ### Communication protocol
 * Daily communication will occur through the team's messaging channel
@@ -27,3 +31,9 @@ TODO
 
 ### Role Rotation
 Roles rotation will take place as described in this [document](https://docs.google.com/spreadsheets/d/1zly0gbEKon8gDB5dBRPBrb0S1m_LGPXk0TetfwWitUQ/edit?usp=sharing)
+
+### Time budget
+For the moment, we will use the suggested time allocation described [here](https://github.com/swent-epfl/public/tree/main/project/README.md#m1-and-m2).
+
+### Risk Planning
+TODO
