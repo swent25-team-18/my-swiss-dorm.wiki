@@ -1,0 +1,29 @@
+Welcome to the my-swiss-dorm wiki!
+
+## Collaboration conventions
+### Branch names
+Branch names should follow one of these two patterns:
+* Personal branch: `<initials>/<branch-purpose>` (e.g. `mb/ci-nested-fix`)
+* Shared branch: `<type>/<branch-purpose>` (e.g. `feature/direct-messages`)
+
+### Commit message
+A usual commit message should follow the [conventional commits style](https://www.conventionalcommits.org/en/v1.0.0/).
+
+### Code review
+Each pull request must be reviewed by at least one teammate.
+TODO
+
+### Communication protocol
+* Daily communication will occur through the team's messaging channel
+* For merge conflicts or complex issues:
+    * 1. Attempt resolution in the pull request discussion
+    * 2. If unresolved, escalate to a short synchronous meeting
+    * 3. If still blocked, escalate to the Scrum Master
+
+## Collaboration organization
+### Team meetings
+* Held once per week on Mondays from 17:00
+* An additional meeting may be scheduled on Wednesdays if needed.
+
+### Role Rotation
+Roles rotation will take place as described in this [document](https://docs.google.com/spreadsheets/d/1zly0gbEKon8gDB5dBRPBrb0S1m_LGPXk0TetfwWitUQ/edit?usp=sharing)
