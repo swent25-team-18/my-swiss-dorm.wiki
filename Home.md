@@ -36,4 +36,5 @@ Roles rotation will take place as described in this [document](https://docs.goog
 For the moment, we will use the suggested time allocation described [here](https://github.com/swent-epfl/public/tree/main/project/README.md#m1-and-m2).
 
 ### Risk Planning
-TODO
+* Identified:
+    * For few weeks, some of us will have impediments, which may limit the flexibility of organizing team meetings.
