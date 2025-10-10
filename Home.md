@@ -3,6 +3,10 @@ Welcome to the my-swiss-dorm wiki!
 ## Design
 Here is a link to our application's [figma](https://www.figma.com/design/ZWLWDTwJYxXIbm5lXj0ImE/MySwissDorm?node-id=0-1&p=f)
 
+## Architecture Diagram
+Here is a link to our application's [Architecture Diagram](https://www.figma.com/design/ZWLWDTwJYxXIbm5lXj0ImE/MySwissDorm?node-id=0-1&p=f)
+https://excalidraw.com
+
 ## Collaboration conventions
 ### Branch names
 Branch names should follow one of these two patterns:
