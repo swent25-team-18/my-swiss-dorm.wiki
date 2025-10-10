@@ -4,8 +4,8 @@ Welcome to the my-swiss-dorm wiki!
 Here is a link to our application's [figma](https://www.figma.com/design/ZWLWDTwJYxXIbm5lXj0ImE/MySwissDorm?node-id=0-1&p=f)
 
 ## Architecture Diagram
-Here is a link to our application's [Architecture Diagram](https://www.figma.com/design/ZWLWDTwJYxXIbm5lXj0ImE/MySwissDorm?node-id=0-1&p=f)
-https://excalidraw.com
+Here is a link to our application's [Architecture Diagram](https://excalidraw.com/#json=dOKoIX0qvPCe_WsI4Tn-5,XiYwmeW16NV28qY6oo5o7g)
+
 
 ## Collaboration conventions
 ### Branch names
