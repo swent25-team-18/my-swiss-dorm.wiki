@@ -1,2 +1,2 @@
-# Epics of our application
+# Epic 1
 - As a new user of My Swiss Dorm, I would like to be able to create an account on the app, view my profile, and post a rental listing, then view it, so that I can move out of my accommodation and ensure that users will see the rental listing and that they will see that I am the advertiser.
