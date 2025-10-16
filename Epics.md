@@ -1,2 +1,2 @@
 # Epic 1
-- As a new user of My Swiss Dorm, I would like to be able to create an account on the app, view my profile, and post a rental listing, then view it, so that I can move out of my accommodation and ensure that users will see the rental listing and that they will see that I am the advertiser.
+- As a new user of My Swiss Dorm, I would like to be able to create an account on the app, view my profile, go back to the homepage, and see the rental listings for a city, so that I can have an idea of what kind of listings are available.
