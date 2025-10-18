@@ -33,8 +33,7 @@ A usual commit message should follow the [conventional commits style](https://ww
 
 ## Collaboration organization
 ### Team meetings
-* Held once per week on Mondays from 17:00
-* An additional meeting may be scheduled on Wednesdays generally.
+Held twice per week on Mondays from 17:00 and on Wednesdays from 15:00
 
 ### Role Rotation
 Roles rotation will take place as described in this [document](https://docs.google.com/spreadsheets/d/1zly0gbEKon8gDB5dBRPBrb0S1m_LGPXk0TetfwWitUQ/edit?usp=sharing)
