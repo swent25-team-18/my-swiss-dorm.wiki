@@ -1,7 +1,7 @@
 Welcome to the my-swiss-dorm wiki!
 
 ## Design
-Here is a link to our application's [figma](https://www.figma.com/design/ZWLWDTwJYxXIbm5lXj0ImE/MySwissDorm?node-id=0-1&p=f)
+Here is a link to our application's [figma](https://www.figma.com/design/XbtLYdmVy6eMZRafkgtyAX/MySwissDorm?m=auto&t=hZvRKo6cEr5kbGtE-6)
 
 ## Architecture Diagram
 Here is a link to our application's [Architecture Diagram](https://excalidraw.com/#json=5F-CM91hcsoGbhLDusTLQ,g-FaIuwhOIJwFtznhBzrUQ)
