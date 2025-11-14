@@ -4,7 +4,7 @@ Welcome to the my-swiss-dorm wiki!
 Here is a link to our application's [figma](https://www.figma.com/design/XbtLYdmVy6eMZRafkgtyAX/MySwissDorm?m=auto&t=hZvRKo6cEr5kbGtE-6)
 
 ## Architecture Diagram
-Here is a link to our application's [Architecture Diagram](https://excalidraw.com/#json=PhghfLf1dybmLg1KsPNFH,7tZDR0r6rjuqAWg6nIlomw)
+Here is a link to our application's [Architecture Diagram](https://excalidraw.com/#json=9BwvZAueA4xBZLAvYaGNc,8KrMskUJQvhjycKrciTDVA)
 
 
 ## Collaboration conventions
