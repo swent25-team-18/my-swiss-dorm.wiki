@@ -1,1 +1,0 @@
-As a user, I want to bookmark listings I am interested in to easily access them later, share listings with others via a link or QR code, and contact the listing owner directly through the app to apply for the residency.
