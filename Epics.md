@@ -4,3 +4,7 @@
 # Epic 3
 
 -As a user, I want to bookmark listings I am interested in to easily access them later, share listings with others via a link or QR code, and contact the listing owner directly through the app to apply for the residency.
+
+# Epic 4
+
+As a user, I want to be able to add and delete my profile picture, filter rental listings to see the ones I'm interested in, and see listings and reviews without the need to Sign in with google.
