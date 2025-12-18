@@ -6,6 +6,9 @@ Here is a link to our application's [figma](https://www.figma.com/design/XbtLYdm
 ## Architecture Diagram
 Here is a link to our application's [Architecture Diagram](https://excalidraw.com/#json=tGFIp-U_D3D1qKq9SjxSk,JuP24SaDcuhmalJb-UpGqw)
 
+## Flow in offline mode
+When a user uses the app offline, he has limited access to app features. He can still see all listings and reviews last loaded on his device. He can also modify all possible aspects of him profile or settings, going from his personal information to app settings like dark mode or blocked users and bookmarked listings.
+
 
 ## Collaboration conventions
 ### Branch names
